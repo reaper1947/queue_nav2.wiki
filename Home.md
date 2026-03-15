@@ -15,7 +15,7 @@ The robot performs the following tasks:
 This project is built on top of the ROS2 Navigation2 stack.
 
 ---
-
+```bash
 # System Architecture
 
 Queue Goal Manager
@@ -37,13 +37,13 @@ cmd_vel
         │
         ▼
 Robot Motion
-
+```
 ---
 
 # Repository Structure
 
 queue_nav2
-
+```bash
 ├── queue_nav2
 │   ├── queue_node.py
 │
@@ -53,3 +53,4 @@ queue_nav2
 ├── package.xml
 ├── setup.py
 └── setup.cfg
+```
