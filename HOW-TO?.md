@@ -11,6 +11,7 @@ The system allows the robot to:
 - Navigate continuously in loop mode
 - Pause, resume, or cancel navigation
 
+Every service can use on UI dashboard.
 ---
 
 # 1. Save Current Robot Pose
@@ -22,6 +23,8 @@ Open a terminal and run:
 ```bash
 ros2 service call /save_current_pose std_srvs/srv/Trigger {}
 ```
+
+
 # 2. List Saved POIs
 To check all stored POIs:
 ```bash
@@ -32,6 +35,8 @@ Example output:
 std_srvs.srv.Trigger_Response(success=True, message="Available POIs: ['LM1', 'LM2', 'LM3']")
 ```
 These names represent saved navigation locations.
+
+
 # 3. Check POI Status
 You can monitor navigation status using:
 ```bash
@@ -42,6 +47,7 @@ Example output:
 [current_target: LM1 status: navigating](data: 'Moving: False | Target: None | Queue: [] | Loop: OFF')
 ```
 This topic provides real-time navigation state.
+
 
 # 4. Enable or Disable Loop Mode
 Loop mode determines whether the robot continuously cycles through POIs.
@@ -54,9 +60,14 @@ Enable loop mode:
 ```bash
 ros2 service call /set_loop_mode example_interfaces/srv/SetBool "{data: true}"
 ```
+
+
 # 5. Navigation Modes
 Send the robot to one location.
+
 ---
+
+
 # Mode 1: Navigate to a Single POI
 
 Send the robot to one location.
@@ -70,6 +81,7 @@ Robot will:
 Navigate to LM1
 Stop after reaching the goal
 ---
+
 # Mode 2: Queue Navigation (Multiple POIs)
 Navigate through multiple POIs sequentially.
 
@@ -79,6 +91,8 @@ ros2 service call /go_to_poi queue_nav2_interfaces/srv/GoToPoi "{poi_names: ['LM
 ```
 After reaching the last POI, navigation stops.
 ---
+
+
 # Mode 3: Infinite Loop Navigation
 
 Robot continuously loops through POIs.
@@ -93,6 +107,8 @@ LM1 → LM2 → LM1 → LM2 → ...
 ```
 The robot will continue indefinitely until stopped.
 ---
+
+
 # 6. Control Navigation
 Pause robot movement.
 ```bash
@@ -112,18 +128,7 @@ ros2 service call /cancel_nav std_srvs/srv/Trigger {}
 ```
 The robot will stop immediately and clear the current goal queue.
 
-<html><head></head><body>
-Service | Description
--- | --
-/save_current_pose | Save robot pose as POI
-/list_pois | Show stored POIs
-/go_to_poi | Send robot to POI(s)
-/pause_nav | Pause navigation
-/resume_nav | Resume navigation
-/cancel_nav | Cancel navigation
-/set_loop_mode | Enable/disable loop
 
-</body></html>
 
 # Navigation Flow
 Queue navigation follows this pipeline:
