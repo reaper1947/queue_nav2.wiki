@@ -13,6 +13,9 @@ The robot performs the following tasks:
 4. Move to the next goal when the previous goal is reached
 
 This project is built on top of the ROS2 Navigation2 stack.
+<img width="696" height="984" alt="image" src="https://github.com/user-attachments/assets/3bf03957-aebb-4e6c-a119-cbe3d1f23e0c" />
+
+<img width="1054" height="930" alt="image" src="https://github.com/user-attachments/assets/a5ae2ab3-2df8-4e6d-a8b7-d04c269c90e3" />
 
 ---
 ```bash
