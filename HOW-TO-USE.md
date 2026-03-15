@@ -16,6 +16,18 @@ The robot performs the following tasks:
 ```bash
 git clone https://github.com/reaper1947/queue_nav2.git
 ```
+Then build your pkg
+
+Before running the queue node, Navigation2 must be running.
+
+# Start Run
+```bash
+ros2 run queue_nav2 poi_manager 
+```
+# UI
+```bash
+python3 nav2_control_gui.py 
+```
 
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/3bf03957-aebb-4e6c-a119-cbe3d1f23e0c" />
 
