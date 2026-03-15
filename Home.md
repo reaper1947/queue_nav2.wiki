@@ -12,6 +12,11 @@ The robot performs the following tasks:
 3. Navigate to each goal sequentially
 4. Move to the next goal when the previous goal is reached
 
+# Install 
+```bash
+git clone https://github.com/reaper1947/queue_nav2.git
+```
+
 <img width="400" height="600" alt="image" src="https://github.com/user-attachments/assets/3bf03957-aebb-4e6c-a119-cbe3d1f23e0c" />
 
 <img width="1900" height="700" alt="image" src="https://github.com/user-attachments/assets/a5ae2ab3-2df8-4e6d-a8b7-d04c269c90e3" />
